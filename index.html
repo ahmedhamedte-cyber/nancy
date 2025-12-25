@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ahmed Hamed | Cybersecurity Leadership</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Fira+Code&family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <link rel="stylesheet" href="src/style.css">
+</head>
+<body data-theme="light">
+
+    <nav>
+        <div class="nav-container">
+            <div class="nav-brand">
+                <img src="assets/logo.png" alt="Logo" class="logo">
+                <img src="assets/programname.png" alt="Program" class="program-tag">
+            </div>
+            <div class="nav-menu">
+                <a href="#who-am-i">Who Am I?</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#achievements">Achievements</a>
+                <button id="theme-toggle" class="theme-btn"><i data-lucide="moon"></i></button>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content" data-aos="zoom-out">
+            <h1 class="hero-quote">“Awareness of cyber threats is the key to preventing cybersecurity attacks”</h1>
+        </div>
+    </header>
+
+    <section id="who-am-i" class="container section-padding">
+        <h2 class="section-heading">Who Am I?</h2>
+        <div class="journey-grid">
+            <div class="journey-card" data-aos="fade-right">
+                <div class="card-img-wrapper">
+                    <div class="placeholder-img blue-grad"><i data-lucide="binary"></i></div>
+                </div>
+                <div class="card-body">
+                    <h3>The Beginning (2004)</h3>
+                    <p>I started my journey in computer science as a fresh graduate, driven by curiosity about how systems work and how they can be protected. My focus was on learning the fundamentals and gaining hands-on experience through real-world challenges.</p>
+                </div>
+            </div>
+            <div class="journey-card" data-aos="fade-left">
+                <div class="card-img-wrapper">
+                    <img src="assets/face2.png" alt="Ahmed Hamed" class="face-img">
+                </div>
+                <div class="card-body">
+                    <h3>After: Leadership</h3>
+                    <p>Today, with 18+ years of experience, I serve as a Unit Manager leading teams and overseeing security operations. My role has evolved from technical execution to shaping security strategies that enable business growth.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="learning-station section-padding">
+        <div class="container">
+            <h2 class="section-heading">Learning Station</h2>
+            <div class="skills-grid">
+                <div class="skills-box" data-aos="fade-up">
+                    <h3>Professional Skills</h3>
+                    <div class="skill-item">
+                        <span>Presentation Skills</span>
+                        <div class="progress-bar"><div class="fill" style="width: 95%;"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <span>Highly Organized / Self-Motivated</span>
+                        <div class="progress-bar"><div class="fill" style="width: 98%;"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <span>Multitasking under Pressure</span>
+                        <div class="progress-bar"><div class="fill" style="width: 90%;"></div></div>
+                    </div>
+                </div>
+                <div class="hobbies-box" data-aos="fade-up" data-aos-delay="200">
+                    <h3>Personal Interests</h3>
+                    <div class="hobby-icons">
+                        <div class="hobby"><i data-lucide="anchor"></i><span>Fishing</span></div>
+                        <div class="hobby"><i data-lucide="trophy"></i><span>Football</span></div>
+                        <div class="hobby"><i data-lucide="waves"></i><span>Swimming</span></div>
+                        <div class="hobby"><i data-lucide="zap"></i><span>Kung Fu</span></div>
+                        <div class="hobby"><i data-lucide="layout-grid"></i><span>Chess</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="container section-padding">
+        <h2 class="section-heading">Application Terminal</h2>
+        <div class="terminal" data-aos="zoom-in">
+            <div class="terminal-header">
+                <div class="dots"><span class="red"></span><span class="yellow"></span><span class="green"></span></div>
+                <div class="terminal-title">project_history.sh</div>
+            </div>
+            <div class="terminal-tabs">
+                <button class="tab-link active" onclick="openTab(event, 'before')">Before</button>
+                <button class="tab-link" onclick="openTab(event, 'after')">After</button>
+            </div>
+            <div class="terminal-body" id="before">
+                <p class="t-comment">// Early Career Involvement</p>
+                <p><span class="t-cmd">$</span> My role focused on identifying application vulnerabilities and validating basic security controls, using each assessment as a learning opportunity.</p>
+            </div>
+            <div class="terminal-body hidden" id="after">
+                <p class="t-comment">// Current Impactful Projects</p>
+                <p><span class="t-cmd">$</span> Securing national-level applications through risk evaluation, architecture review, and compliance alignment to ensure trustworthiness.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="achievements" class="container section-padding">
+        <h2 class="section-heading">Achievement Station</h2>
+        <div class="hex-grid">
+            <div class="hex" data-aos="flip-right"><span>LDP 13</span></div>
+            <div class="hex" data-aos="flip-right"><span>CND</span></div>
+            <div class="hex" data-aos="flip-right"><span>IBDL</span></div>
+            <div class="hex" data-aos="flip-right"><span>CISA</span></div>
+            <div class="hex" data-aos="flip-right"><span>Cloud</span></div>
+            <div class="hex" data-aos="flip-right"><span>TTT</span></div>
+            <div class="hex" data-aos="flip-right"><span>CEH v11</span></div>
+            <div class="hex" data-aos="flip-right"><span>WPTP</span></div>
+            <div class="hex" data-aos="flip-right"><span>K8s</span></div>
+            <div class="hex" data-aos="flip-right"><span>SOC</span></div>
+        </div>
+    </section>
+
+    <footer class="footer section-padding">
+        <div class="container text-center">
+            <h2 data-aos="fade-up">Connect with Me</h2>
+            <div class="qr-box" data-aos="zoom-in">
+                <img src="assets/linkedingQR.jfif" alt="LinkedIn QR">
+            </div>
+        </div>
+    </footer>
+
+    <script src="src/script.js"></script>
+</body>
+</html>

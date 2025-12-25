@@ -1,0 +1,89 @@
+:root {
+    --primary: #6d28d9;
+    --accent: #a78bfa;
+    --bg: #ffffff;
+    --text: #1f2937;
+    --glass: rgba(255, 255, 255, 0.8);
+    --border: #e5e7eb;
+}
+
+[data-theme="dark"] {
+    --bg: #0f172a;
+    --text: #f1f5f9;
+    --glass: rgba(30, 41, 59, 0.8);
+    --border: #334155;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Inter', sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; transition: 0.3s; }
+.container { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+.section-padding { padding: 80px 0; }
+.section-heading { text-align: center; margin-bottom: 50px; font-family: 'Orbitron', sans-serif; color: var(--primary); }
+
+/* Nav */
+nav { position: fixed; width: 100%; top: 0; background: var(--glass); backdrop-filter: blur(10px); z-index: 1000; border-bottom: 1px solid var(--border); }
+.nav-container { display: flex; justify-content: space-between; align-items: center; padding: 15px 5%; }
+.logo { height: 40px; }
+.program-tag { height: 20px; margin-left: 15px; }
+.nav-menu a { margin: 0 15px; text-decoration: none; color: var(--text); font-weight: 600; font-size: 0.9rem; }
+.theme-btn { background: none; border: none; cursor: pointer; color: var(--primary); font-size: 1.2rem; }
+
+/* Hero */
+.hero { height: 80vh; background: url('../assets/defence.jpg') center/cover no-repeat; display: flex; align-items: center; justify-content: center; position: relative; }
+.hero-overlay { position: absolute; inset: 0; background: rgba(0, 0, 0, 0.6); }
+.hero-content { position: relative; z-index: 1; text-align: center; padding: 0 10%; }
+.hero-quote { font-family: 'Orbitron', sans-serif; color: white; font-size: 2.2rem; max-width: 900px; }
+
+/* Who Am I Cards */
+.journey-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; }
+.journey-card { background: var(--bg); border: 1px solid var(--border); border-radius: 15px; overflow: hidden; box-shadow: 0 10px 25px rgba(0,0,0,0.05); }
+.card-img-wrapper { height: 200px; overflow: hidden; }
+.face-img { width: 100%; height: 100%; object-fit: cover; object-position: top; }
+.placeholder-img { height: 100%; display: flex; align-items: center; justify-content: center; color: white; }
+.blue-grad { background: linear-gradient(45deg, #4c1d95, #7c3aed); }
+.card-body { padding: 25px; }
+.card-body h3 { color: var(--primary); margin-bottom: 10px; }
+
+/* Learning Station */
+.learning-station { background: #f5f3ff; }
+[data-theme="dark"] .learning-station { background: #1e1b4b; }
+.skills-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
+.progress-bar { background: var(--border); height: 8px; border-radius: 4px; margin-top: 5px; }
+.fill { background: var(--primary); height: 100%; border-radius: 4px; }
+.skill-item { margin-bottom: 15px; font-weight: 600; }
+.hobby-icons { display: flex; flex-wrap: wrap; gap: 20px; }
+.hobby { text-align: center; width: 80px; }
+.hobby i { color: var(--primary); display: block; margin-bottom: 5px; }
+
+/* Terminal */
+.terminal { background: #1e1e1e; border-radius: 10px; overflow: hidden; font-family: 'Fira Code', monospace; }
+.terminal-header { background: #333; padding: 10px; display: flex; align-items: center; justify-content: space-between; }
+.dots span { height: 12px; width: 12px; border-radius: 50%; display: inline-block; margin-right: 5px; }
+.red { background: #ff5f56; } .yellow { background: #ffbd2e; } .green { background: #27c93f; }
+.terminal-tabs { background: #252526; display: flex; }
+.tab-link { padding: 10px 20px; background: none; border: none; color: #888; cursor: pointer; }
+.tab-link.active { background: #1e1e1e; color: #fff; }
+.terminal-body { padding: 25px; color: #d4d4d4; min-height: 150px; }
+.t-comment { color: #6a9955; }
+.t-cmd { color: #569cd6; font-weight: bold; }
+.hidden { display: none; }
+
+/* Hex Achievement */
+.hex-grid { display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; }
+.hex { 
+    width: 140px; height: 160px; background: var(--primary); color: white;
+    clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+    display: flex; align-items: center; justify-content: center; text-align: center;
+    font-weight: bold; font-size: 0.8rem; padding: 10px; transition: 0.3s;
+}
+.hex:hover { transform: scale(1.1); background: var(--accent); }
+
+/* Footer */
+.footer { background: var(--bg); border-top: 1px solid var(--border); }
+.qr-box img { width: 150px; border: 5px solid white; box-shadow: 0 10px 20px rgba(0,0,0,0.1); }
+.text-center { text-align: center; }
+
+@media (max-width: 768px) {
+    .journey-grid, .skills-grid { grid-template-columns: 1fr; }
+    .hero-quote { font-size: 1.5rem; }
+}
